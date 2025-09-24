@@ -18,3 +18,4 @@ terraform {
 }
 provider "aws" {
   region = "ap-southeast-1"   # 👈 change to your desired AWS region
+}
