@@ -6,7 +6,7 @@ terraform {
     organization = "AWS_connect_terraform"   # 👈 your Terraform Cloud org name
 
     workspaces {
-      name ="amazon-connect-admin-guide"   # 👈 your workspace name
+      name ="terraformwithOmer"   # 👈 your workspace name
     }
   }
   required_providers {
